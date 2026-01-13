@@ -1,0 +1,7 @@
+{
+  "name": "DoodleBox Professional AI",
+  "description": "The premium children's coloring book generator. Studio-quality line art created instantly with Gemini 3 Pro Vision.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
